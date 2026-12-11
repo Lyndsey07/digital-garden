@@ -9,8 +9,8 @@ header {
     background-color:rgb(221, 160, 221);
 
         img {
-            width:120px;
-            height:100px;
+            width:131px;
+            height:129px;
         }
 
         .burger-menu {
@@ -30,11 +30,6 @@ header {
 
         nav {
             display:grid;
-            /* grid-template-columns:1fr 1fr 1fr; */
-            /* grid-template-rows:1fr 1fr 1fr; */
-            /* justify-content:space-between; */
-            /* align-items:center; */
-
             background-color:plum;
 
             position:fixed;
